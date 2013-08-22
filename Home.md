@@ -11,7 +11,7 @@ Other programs will be available to do things such as remote commands, run scrip
 R2_Servo_Control.py
 
 * Creates a named pipe called /tmp/r2_commands.pipe
-* Loads a config file (servo.conf) with name, channel, min and max values for servos
+* Loads a config file ([servo.conf](https://github.com/dpoulson/r2_control/wiki/servo.conf)) with name, channel, min and max values for servos
 * Waits for commands to be piped in
 
 Accepts:
