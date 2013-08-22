@@ -20,3 +20,5 @@ Accepts:
 * QUIT - Quits program
 * HOME - Homes all servos
 * {servo name},{value},{duration} - Name is specified in the config file, and value is between 0 and 1 signifying what position to put the servo in. Duration is in seconds, and if omitted will run as fast as possible
+
+[Running the program](https://github.com/dpoulson/r2_control/wiki/Running)
