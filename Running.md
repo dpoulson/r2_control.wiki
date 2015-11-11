@@ -8,19 +8,18 @@ This will make a directory called r2_control. Change into this directory:
 
 _cd r2_control_
 
-Next you must create a [servo.conf](https://github.com/dpoulson/r2_control/wiki/servo.conf) file to tell it how your servos are arranged amongst other things. Once created, you can start the process up with:
+Next you must create a [main.cfg](https://github.com/dpoulson/r2_control/wiki/main.cfg) file to tell it how your servos are arranged amongst other things. Once created, you can start the process up with:
 
-_sudo ./R2_Servo_Control.py_
+_sudo python main.py _
 
 The program will stay running. Meanwhile, open another terminal session on the Pi and you can test the program by executing:
 
-_echo P4,0.5,5 > /tmp/r2_commands.pipe_
+curl http://127.0.0.1:5000/
 
-This tells it to move the servo you called P4 to its midway position (0.5), over a duration of 5 seconds. 
+This will give you a list of API end points you can connect to, for example,
 
-Current limitations:
+curl http://127.0.0.1:5000/servo/PP1/1/10
 
-* duration control means nothing at the moment - servo will move as quick as possible
-* i2c address is hard coded for now
-* init script coming soon for auto startup.
-* Lots of bugs!
+will instruct PP1 (Pie Panel 1) to open (position 1) over 10 'ticks'
+
+Position is given as a float between 0 and 1, 0 being closed and 1 being open.
