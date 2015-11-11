@@ -2,9 +2,13 @@ main.cfg is the file read on initial start up. This tells the program what modul
 
 `
 [DEFAULT]
+  
 busid=1
+  
 pipe=/tmp/r2_commands.pipe
+  
 debug=true
+  
 debug_lcd=true
 `
 
