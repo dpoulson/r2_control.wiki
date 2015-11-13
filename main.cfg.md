@@ -10,8 +10,8 @@ main.cfg is the file read on initial start up. This tells the program what modul
 
 busid is the i2c bus for your Pi. Normally on older models this is 0, and 1 on newer ones. You can see by doing:
 
-    _sudo i2cdetect -y 0_
-    _sudo i2cdetect -y 1_
+    sudo i2cdetect -y 0
+    sudo i2cdetect -y 1
 
 One of those commands should return a list of all connected devices.
 
