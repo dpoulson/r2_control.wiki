@@ -29,5 +29,10 @@ Other config sections are:
 * dome_lights - Adds dome lighting (teecees or rseries) with custom firmware onto the i2c bus
 * audio - Sets up the audio module
 * scripts - Sets up the scripting module
+* front_hp - for REON HPs i2c control
+* rear_hp
+* top_hp
+* front_psi - for VADER PSI i2c control
+* rear_psi
 
 
