@@ -5,3 +5,6 @@
 * - [[Install]]
 * -- [[Raspberry Pi Core]]
 * -- [[Controllers]]
+* - [[Expansion]]
+* -- [[Voice Recognition]]
+* -- [[Drinks Dispenser]]
