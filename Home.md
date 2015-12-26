@@ -1,20 +1,7 @@
 # r2_control
 
-Python code to control an R2D2 (or other astromech) from a Raspberry Pi over i2c
+R2 Control is a system to allow remote control, and with expansion some autonomy. It is using a core Raspberry Pi and internal network, along with an i2c bus and some custom hardware to control all aspects of an Astromech droid (or many other types of robot). 
 
-A Raspberry Pi is connected to Adafruit i2c servo controllers (http://www.adafruit.com/products/815)
-
-A python program will run to give a REST API for doing most control. 
-
-main.py
-
-* Loads in the main config file [format]
-* Parses config file for various attached hardware
-* Loads objects to control hardware
-* Sets up REST API for control
-
-Accepts:
-
-http://127.0.0.1:5000/
-
-[Running the program](https://github.com/dpoulson/r2_control/wiki/Running)
+[Overview]
+[Install]
+[Expansion]
