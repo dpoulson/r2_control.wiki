@@ -1,5 +1,7 @@
 * [[Home]]
 * - [[Overview]]
-* -- [[Raspberry Pi Core]]
+* -- [[Pi Network]]
 * -- [[Hardware]]
 * - [[Install]]
+* -- [[Raspberry Pi Core]]
+* -- [[Controllers]]
