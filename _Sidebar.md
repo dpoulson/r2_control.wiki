@@ -8,6 +8,7 @@
 * --- [[main.cfg]]
 * --- [[servo.cfg]]
 * -- [[Controllers]]
+* -- [[Scripting]]
 * - [[Expansion]]
 * -- [[Voice Recognition]]
 * -- [[Drinks Dispenser]]
