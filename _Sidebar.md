@@ -4,6 +4,8 @@
 * -- [[Hardware]]
 * - [[Install]]
 * -- [[Raspberry Pi Core]]
+* -- [[Main Code]]
+* --- [[main.cfg]]
 * -- [[Controllers]]
 * - [[Expansion]]
 * -- [[Voice Recognition]]
