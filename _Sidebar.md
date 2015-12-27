@@ -6,6 +6,7 @@
 * -- [[Raspberry Pi Core]]
 * -- [[Main Code]]
 * --- [[main.cfg]]
+* --- [[servo.conf]]
 * -- [[Controllers]]
 * - [[Expansion]]
 * -- [[Voice Recognition]]
