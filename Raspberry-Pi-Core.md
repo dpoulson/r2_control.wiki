@@ -11,4 +11,10 @@ Next, as the pi user in their home directory, check out the latest version of th
 
 git clone https://github.com/dpoulson/r2_control.git
 
+## Setup i2c
+Follow the directions here to setup and configure i2c on your Pi
+
+https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c
+
+
 ## Init scripts
