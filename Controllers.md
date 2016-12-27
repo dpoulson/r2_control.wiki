@@ -1,0 +1,10 @@
+The main code provides a [REST API](https://github.com/dpoulson/r2_control/wiki/API) that means control systems can be written independently of the main code. This allows a lot of flexibility and the possibility of some forms of automation or reactions to the environment (such as recognising when someone is standing infront of the droid, and triggering some form of reaction)
+
+### Web interface 
+By default, there is always a web interface available at the Pi IP address, this gives control over scripts, simple servo operation, sounds, and also the ability to shutdown the Pi cleanly.
+
+### PS3 controller
+The PS3 controller allows for many combinations of buttons to trigger all sorts of effects and actions. The code included will read in config files for combinations and call the REST API to trigger them. It will also directly control the main drive motors.
+
+### Wii controller
+Similar to the PS3 controller, but with fewer available key combinations, the Wii remote and nunchuck have the benefit that the remote can be hidden in an inside pocket of a jacket, and the nunchuck cable run down the sleeve to give a very discrete controller, to heighten the illusion of R2 and remove the site of an operator running him. 
