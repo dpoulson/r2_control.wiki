@@ -12,7 +12,7 @@ GET to trigger the given sound
 GET gives a comma separated list of available sounds
 ## /audio/random/
 GET returns types of sounds available at random
-## /audio/random/<name>
+## /audio/random/\<name\>
 GET to play a random sound of a given type
 ## /audio/random/list
 GET returns types of sounds available at random
@@ -20,23 +20,23 @@ GET returns types of sounds available at random
 None
 ## /audio/volume/\<level\>
 None
-## /controller/ps3/<js>
+## /controller/ps3/\<js\>
 None
-## /lcd/<message>
+## /lcd/\<message\>
 GET to write a message to the LCD screen
 ## /script/
 GET gives a comma separated list of available scripts
-## /script/<name>/<loop>
+## /script/\<name\>/\<loop\>
 GET to trigger the named script
 ## /script/list
 GET gives a comma separated list of available scripts
 ## /script/running
 GET a list of all running scripts and their ID
-## /script/stop/<script_id>
+## /script/stop/\<script_id\>
 GET a script ID to stop that script
 ## /servo/
 GET to list all current servos and position
-## /servo/<part>/<servo_name>/<servo_position>/<servo_duration>
+## /servo/\<part\>/\<servo_name\>/\<servo_position\>/\<servo_duration\>
 GET will move a selected servo to the required position over a set duration
 ## /servo/body/list
 GET to list all current servos and position
@@ -50,6 +50,6 @@ GET to list all current servos and position
 GET to open all servos
 ## /shutdown/now
 None
-## /teecee/<int:effect>
+## /teecee/\<int:effect\>
 GET to fire off dome lighting effect 
 
