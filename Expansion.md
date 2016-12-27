@@ -1,0 +1,1 @@
+The [REST API](https://github.com/dpoulson/r2_control/wiki/API) gives a great scope for expansion. Including things like voice commands, visual tracking (dome follows person, or even entire droid), or inbuilt utilities such as a drinks dispenser. 
