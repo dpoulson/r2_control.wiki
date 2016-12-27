@@ -18,7 +18,7 @@ GET to play a random sound of a given type
 GET returns types of sounds available at random
 ## /audio/volume
 None
-## /audio/volume/<level>
+## /audio/volume/\<level\>
 None
 ## /controller/ps3/<js>
 None
