@@ -4,6 +4,8 @@ All servos are controlled via the Adafruit controller over i2c. One controller w
 The controllers will utilize a separate 6v power supply to drive the servos.
 
 ### Sabertooth Motor controller
+[https://www.dimensionengineering.com/products/sabertooth2x12rc](https://www.dimensionengineering.com/products/sabertooth2x12rc)
+This takes in two servo PWM connections, and either drives two motors in a tank style, or mixes the two to give a true driving style
 
 ### TeeCees lights
 
