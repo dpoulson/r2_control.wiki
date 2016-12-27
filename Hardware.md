@@ -1,17 +1,17 @@
-# Adafruit 16 channel PWM i2c controller
+### Adafruit 16 channel PWM i2c controller
 
 All servos are controlled via the Adafruit controller over i2c. One controller will be in the body, another in the dome. If more than 16 channels are needed in either dome or body, than alterations need to be made to the main code. 
 The controllers will utilize a separate 6v power supply to drive the servos.
 
-# Sabertooth Motor controller
+### Sabertooth Motor controller
 
-# TeeCees lights
+### TeeCees lights
 
-# REON Holoprojector boards
+### REON Holoprojector boards
 
-# RSeries Logics
+### RSeries Logics
 
-# CBI and Data panel lighting
+### CBI and Data panel lighting
 
-# JEDI PSIs
+### JEDI PSIs
 
