@@ -1,6 +1,6 @@
 main.cfg is the file read on initial start up. This tells the program what modules are connected. 
 
-# DEFAULT
+### DEFAULT
 There must be at least a [DEFAULT] section with the following details:
 
 ```    
@@ -11,7 +11,7 @@ There must be at least a [DEFAULT] section with the following details:
     debug_lcd=true
 ```    
 
-busid is the i2c bus for your Pi. Normally on older models this is 0, and 1 on newer ones. You can see by doing:
+* busid is the i2c bus for your Pi. Normally on older models this is 0, and 1 on newer ones. You can see by doing:
 
 ```
     sudo i2cdetect -y 0
@@ -20,17 +20,16 @@ busid is the i2c bus for your Pi. Normally on older models this is 0, and 1 on n
 
 One of those commands should return a list of all connected devices.
 
-debug sets up console debug
+* debug sets up console debug
 
-debug_lcd sets up debug messages to a connected LCD
+* debug_lcd sets up debug messages to a connected LCD
 
-# body
+### body
 Sets up an adafruit servo module for the body. 
-
 
 See [Servo Config](https://github.com/dpoulson/r2_control/wiki/servo.cfg) for details on configuring.
 
-# dome
+### dome
 Sets up an adafruit servo module for the dome. 
 
 See [Servo Config](https://github.com/dpoulson/r2_control/wiki/servo.cfg) for details on configuring.
