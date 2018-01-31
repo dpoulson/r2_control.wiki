@@ -2,8 +2,8 @@ R2 Control has a very simple scripting language to do automated routines. This c
 
 Current key words:
 
-sleep
+### sleep
 
-sleep,4 will sleep for 4 seconds
-sleep,random,20,60 will sleep for a random time between 20 and 60 seconds
+* `sleep,4` - will sleep for 4 seconds
+* `sleep,random,20,60` - will sleep for a random time between 20 and 60 seconds
 
