@@ -1,6 +1,6 @@
 main.cfg is the file read on initial start up. This tells the program what modules are connected. 
 
-### DEFAULT
+# DEFAULT
 There must be at least a [DEFAULT] section with the following details:
 
 ```    
@@ -24,13 +24,13 @@ debug sets up console debug
 
 debug_lcd sets up debug messages to a connected LCD
 
-### body
+# body
 Sets up an adafruit servo module for the body. 
 
 
 See [Servo Config](https://github.com/dpoulson/r2_control/wiki/servo.cfg) for details on configuring.
 
-### dome
+# dome
 Sets up an adafruit servo module for the dome. 
 
 See [Servo Config](https://github.com/dpoulson/r2_control/wiki/servo.cfg) for details on configuring.
