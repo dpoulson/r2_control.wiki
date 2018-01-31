@@ -3,19 +3,23 @@
 All servos are controlled via the Adafruit controller over i2c. One controller will be in the body, another in the dome. If more than 16 channels are needed in either dome or body, than alterations need to be made to the main code. 
 The controllers will utilize a separate 6v power supply to drive the servos.
 
-### Sabertooth Motor controller
+### Sabertooth Dual Motor controller
 
 [https://www.dimensionengineering.com/products/sabertooth2x32](https://www.dimensionengineering.com/products/sabertooth2x32)
 
 This communicates using a serial protocol with checksums to ensure reliable communication. The python library for this can be found here:
 
-(https://github.com/dpoulson/SabertoothPacketSerial)
+* https://github.com/dpoulson/SabertoothPacketSerial
+
+### Syren Motor controller
 
 ### TeeCees lights
 
+### RSeries Logics
+
 ### REON Holoprojector boards
 
-### RSeries Logics
+### Flthy Holoprojector system
 
 ### CBI and Data panel lighting
 
