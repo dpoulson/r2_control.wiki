@@ -6,7 +6,7 @@ By default, there is always a web interface available at the Pi IP address, this
 ### [Telegram controller](https://github.com/dpoulson/r2_control/wiki/Telegram_controller)
 If R2 has an internet connection, then it is possible to do some basic communication via Telegram instant messenger
 
-## [Joystick controllers](https://github.com/dpoulson/r2_control/wiki/Joysticks)
+# [Joystick controllers](https://github.com/dpoulson/r2_control/wiki/Joysticks)
 With the API in place, there are many different options for joysticks. There is a wrapper script to make the selection of which controller is active.
 
 ### [PS3 controller](https://github.com/dpoulson/r2_control/wiki/PS3)
