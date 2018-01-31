@@ -25,3 +25,10 @@ This communicates using a serial protocol with checksums to ensure reliable comm
 
 ### JEDI PSIs
 
+## Other hardware
+
+* i2c Monitoring system
+* ESP8266 modules
+* Mobile dongle for remote internet
+* USB Wifi for hotspot
+
