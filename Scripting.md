@@ -1,4 +1,4 @@
-R2 Control has a very simple scripting language to do automated routines. This can be either looping scripts to randomly play sounds or twitch a servo, or a complicated routine to do flap ripples or more.
+R2 Control has a very simple scripting language to do automated routines. This can be either looping scripts to randomly play sounds or twitch a servo, or a complicated routine to do flap ripples or more. To create a script, simply create a text file with the file extension of .scr in the scripts directory.
 
 Current key words:
 
