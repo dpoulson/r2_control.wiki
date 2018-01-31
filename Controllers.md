@@ -6,7 +6,8 @@ By default, there is always a web interface available at the Pi IP address, this
 ### [Telegram controller](https://github.com/dpoulson/r2_control/wiki/Telegram_controller)
 If R2 has an internet connection, then it is possible to do some basic communication via Telegram instant messenger
 
-## Joystick controllers
+## [Joystick controllers](https://github.com/dpoulson/r2_control/wiki/Joysticks)
+With the API in place, there are many different options for joysticks. There is a wrapper script to make the selection of which controller is active.
 
 ### [PS3 controller](https://github.com/dpoulson/r2_control/wiki/PS3)
 The PS3 controller allows for many combinations of buttons to trigger all sorts of effects and actions. The code included will read in config files for combinations and call the REST API to trigger them. It will also directly control the main drive motors.
