@@ -18,8 +18,8 @@ git clone https://github.com/dpoulson/r2_control.git
 Some extra python libraries are required for some scripts. It is preferable to clone the repos and install in development modes.
 
 ```
-git clone git@github.com:dpoulson/SyrenPacketSerial.git
-git clone git@github.com:dpoulson/SabertoothPacketSerial.git
+git clone https://github.com/dpoulson/SyrenPacketSerial.git
+git clone https://github.com/dpoulson/SabertoothPacketSerial.git
 git clone https://github.com/adafruit/Adafruit_Python_GPIO.git
 git clone https://github.com/adafruit/Adafruit_Python_PCA9685.git
 sudo pip install -e SyrenPacketSerial
