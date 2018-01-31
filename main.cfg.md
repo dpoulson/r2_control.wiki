@@ -6,12 +6,11 @@ There must be at least a [DEFAULT] section with the following details:
 ```    
     [DEFAULT]
     busid=1
-    pipe=/tmp/r2_commands.pipe
     debug=true
     debug_lcd=true
 ```    
 
-* busid is the i2c bus for your Pi. Normally on older models this is 0, and 1 on newer ones. You can see by doing:
+* _**busid**_ is the i2c bus for your Pi. Normally on older models this is 0, and 1 on newer ones. You can see by doing:
 
 ```
     sudo i2cdetect -y 0
@@ -20,9 +19,9 @@ There must be at least a [DEFAULT] section with the following details:
 
 One of those commands should return a list of all connected devices.
 
-* debug sets up console debug
+* _**debug**_ sets up console debug
 
-* debug_lcd sets up debug messages to a connected LCD
+* _**debug_lcd**_ sets up debug messages to a connected LCD
 
 ### body
 Sets up an adafruit servo module for the body. 
@@ -32,8 +31,8 @@ address=0x40
 config_file=servo_body.cfg
 ```
 
-* address is the i2c bus address of the module. Default is 0x40. This should be different for each module
-* config_file is the name of the file with channel definitions for this module. See [Servo Config](https://github.com/dpoulson/r2_control/wiki/servo.cfg) for details on configuring.
+* _**address**_ is the i2c bus address of the module. Default is 0x40. This should be different for each module
+* _**config_file**_ is the name of the file with channel definitions for this module. See [Servo Config](https://github.com/dpoulson/r2_control/wiki/servo.cfg) for details on configuring.
 
 ### dome
 Sets up an adafruit servo module for the dome. 
@@ -43,8 +42,8 @@ address=0x42
 config_file=sero_dome.cfg
 ```
 
-* address is the i2c bus address of the module. Default is 0x40. This should be different for each module
-* config_file is the name of the file with channel definitions for this module. See [Servo Config](https://github.com/dpoulson/r2_control/wiki/servo.cfg) for details on configuring.
+* _**address**_ is the i2c bus address of the module. Default is 0x40. This should be different for each module
+* _**config_file**_ is the name of the file with channel definitions for this module. See [Servo Config](https://github.com/dpoulson/r2_control/wiki/servo.cfg) for details on configuring.
 
 ### lcd
 Sets up an i2c LCD screen
