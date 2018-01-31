@@ -40,17 +40,14 @@ In the root directory of r2_control is a service file that will ensure that the 
 sudo cp /home/pi/r2_control/r2_control.service /lib/systemd/system/
 sudo systemctl enable r2_control
 ```
-## Logging
-Create the log directory
-
-```
-mkdir /home/pi/r2_control/logs
-```
-
-Logging should be done onto a pen drive or similar, to allow easy removal for reviewing data, and to stop wearing out of the raspberry pi SD card.
 
 ## Next steps
+
 * Configure r2_control
 * Reboot
 
+## Optional steps
+
+* Configure hotspot
+* Configure dial back VPN
 
