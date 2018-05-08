@@ -1,5 +1,8 @@
 ### Telegram controller
 
+## Install dependencies
+pip install python-telegram-bot --upgrade
+
 ## Config bot
 
 ## Set up to auto start
