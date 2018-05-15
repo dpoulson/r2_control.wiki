@@ -5,7 +5,7 @@ The core is a base install of raspbian, you can follow any one of hundreds of in
 Once the base Pi is set up, you will need some extra packages
 
 ```
-sudo apt-get install apache2 php libapache2-mod-php python-flask build-essential python-pip python-dev python-smbus python-pygame git bluetooth blueman bluez-hcidump checkinstall libusb-dev libbluetooth-dev joystick pkg-config i2c-tools
+sudo apt-get install apache2 php libapache2-mod-php python-flask build-essential python-pip python-dev python-smbus python-pygame python-requests python-serial git bluetooth blueman bluez-hcidump checkinstall libusb-dev libbluetooth-dev joystick pkg-config i2c-tools
 ```
 
 ## Download code
