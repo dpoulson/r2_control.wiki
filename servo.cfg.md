@@ -3,6 +3,16 @@ The main.cfg can have many servo sections, but by default will have just two. On
 
 ### servo.cfg file format:
 
+'''
+0,TopArm,290,570,290
+1,BotArm,250,530,250
+2,RLD,560,380,560
+3,LLD,210,370,210
+4,DATA,140,660,140
+11,ENABLE_DOME,300,500,0
+12,ENABLE_DRIVE,300,500,0
+'''
+
 number, name, min, max, home
 
 * _number_ is the channel number on the Adafruit controller.
