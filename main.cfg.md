@@ -54,7 +54,6 @@ config_file=servo_dome.cfg
 The monitoring module is for the optional hardware monitoring system. This will monitor battery status, current draw, and many other things, and log the data to a csv file.
 ```
 [monitoring]
-logdir=./logs
 address=0x04
 interval=0.5
 ```
