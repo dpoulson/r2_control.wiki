@@ -4,4 +4,5 @@ R2 Control is a system to allow remote control, and with expansion some autonomy
 
 * [[Overview]]
 * [[Install]]
+* [[Configure]]
 * [[Expansion]]
