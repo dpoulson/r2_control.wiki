@@ -43,7 +43,7 @@ sudo systemctl enable r2_control
 
 ## Next steps
 
-* Configure r2_control
+* [[Configure]] r2_control
 * Reboot
 
 ## Optional steps
