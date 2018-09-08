@@ -12,6 +12,7 @@
 * --- [[Telegram_controller]]
 * --- [[Joysticks]]
 * ---- [[PS3]]
+* ---- [[PSMove]]
 * ---- [[Wii]]
 * -- [[Scripting]]
 * -- [[API]]
