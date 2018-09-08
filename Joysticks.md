@@ -17,5 +17,5 @@ Changing ps3 to the desired control system.
 ## API call to select joystick
 There is also an API call to select the joystick (which writes to the .current file)
 
-/joystick/list will list all possible joysticks
-/joystick/<stick> will select 'stick' as the joystick
+* /joystick/list will list all possible joysticks
+* /joystick/<<stick>> will select 'stick' as the joystick
