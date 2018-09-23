@@ -12,7 +12,7 @@ With the API in place, there are many different options for joysticks. There is 
 ### [PS3 controller](https://github.com/dpoulson/r2_control/wiki/PS3)
 The PS3 controller allows for many combinations of buttons to trigger all sorts of effects and actions. The code included will read in config files for combinations and call the REST API to trigger them. It will also directly control the main drive motors.
 
-=== [PSMove controller](https://github.com/dpoulson/r2_control/wiki/PSMove)
+### [PSMove controller](https://github.com/dpoulson/r2_control/wiki/PSMove)
 This provides a simple and stealthy way to control R2. Using a PSMove controller most activities can be done with one hand. As with the PS3 controller, config files with button combinations is read in and triggers the r2_control REST API. The main drive is controlled using the analog stick.
 
 ### [Wii controller](https://github.com/dpoulson/r2_control/wiki/Wii)
