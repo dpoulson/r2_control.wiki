@@ -42,7 +42,6 @@ GET to send status via telegram (if enabled)
 More API calls can be added by creating modules that use Flask Blueprints
 
 * [[Module_Audio]]
-* [[Module_Script]]
 * [[Module_FlthyHP]]
 * [[Module_VaderPSI]]
 * [[Module_RSeriesLogics]]
