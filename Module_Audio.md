@@ -1,16 +1,16 @@
-### /sounds/
+### /audio/
 GET gives a comma separated list of available sounds
-### /sounds/\<name\>
+### /audio/\<name\>
 GET to trigger the given sound
-### /sounds/list
+### /audio/list
 GET gives a comma separated list of available sounds
-### /sounds/random/
+### /audio/random/
 GET returns types of sounds available at random
-### /sounds/random/\<name\>
+### /audio/random/\<name\>
 GET to play a random sound of a given type
-### /sounds/random/list
+### /audio/random/list
 GET returns types of sounds available at random
-### /sounds/volume
+### /audio/volume
 None
-### /sounds/volume/\<level\>
+### /audio/volume/\<level\>
 None
