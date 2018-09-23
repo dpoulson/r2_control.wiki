@@ -39,5 +39,5 @@ GET to fire off dome lighting effect
 
 ### Modules
 
-* [Module_audio]
+* [[Module_audio]]
 
