@@ -46,4 +46,5 @@ More API calls can be added by creating modules that use Flask Blueprints
 * [[Module_VaderPSI]]
 * [[Module_RSeriesLogics]]
 * [[Module_Scripts]]
+* [[Module_Smoke]]
 
