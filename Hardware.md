@@ -1,3 +1,5 @@
+Some Details about the various bits of hardware. For a quick list of what is supported, check the [[Hardware Support]] page.
+
 ### Adafruit 16 channel PWM i2c controller
 
 All servos are controlled via the Adafruit controller over i2c. One controller will be in the body, another in the dome. If more than 16 channels are needed in either dome or body, than alterations need to be made to the main code. 
