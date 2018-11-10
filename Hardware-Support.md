@@ -12,6 +12,7 @@ Here is a list of possible hardware, and its current support level
 | **Servos**|--|--|
 | Adafruit 16 Channel PWM  | Full | Communication via i2c |
 | **Lighting**|--|--|
+| RSeries | None | WIP |
 | TeeCees  | None | Can be controlled via i2c with custom firmware |
 | VADER | None | Proprietary code :( |
 | FlthyHP | Partial | Colour codes can be set, servo commands are not supported and can crash the i2c bus currently|
