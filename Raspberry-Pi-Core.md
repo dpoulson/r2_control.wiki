@@ -5,7 +5,7 @@ The core is a base install of raspbian, you can follow any one of hundreds of in
 Once the base Pi is set up, you will need some extra packages
 
 ```
-sudo apt-get install apache2 php libapache2-mod-php python-flask build-essential python-pip python-dev python-smbus python-pygame python-requests python-serial git bluetooth blueman bluez-hcidump checkinstall libusb-dev libbluetooth-dev joystick pkg-config i2c-tools
+sudo apt-get install apache2 php libapache2-mod-php python-flask build-essential python-pip python-dev git bluetooth blueman bluez-hcidump checkinstall libusb-dev libbluetooth-dev joystick pkg-config i2c-tools
 ```
 
 ## Download code
@@ -15,17 +15,18 @@ Next, as the pi user in their home directory, check out the latest version of th
 git clone https://github.com/dpoulson/r2_control.git
 ```
 ## Add python libraries
-Some extra python libraries are required for some scripts. It is preferable to clone the repos and install in development modes.
+Some extra python libraries are required for some scripts. This requirement should go away when the code is repackaged properly
 
 ```
-git clone https://github.com/dpoulson/SyrenPacketSerial.git
-git clone https://github.com/dpoulson/SabertoothPacketSerial.git
-git clone https://github.com/adafruit/Adafruit_Python_GPIO.git
-git clone https://github.com/adafruit/Adafruit_Python_PCA9685.git
-sudo pip install -e SyrenPacketSerial
-sudo pip install -e SabertoothPacketSerial
-sudo pip install -e Adafruit_Python_GPIO
-sudo pip install -e Adafruit_Python_PCA9685
+sudo pip install future
+sudo pip install requests
+sudo pip install flask
+sudo pip install pygame
+sudo pip install serial
+sudo pip install mysmbus
+sudo pip install Adafruit-PCA9685
+sudo pip install configparser
+sudo pip install RPi.GPIO
 ```
 
 ## Setup i2c
