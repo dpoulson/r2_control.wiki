@@ -10,10 +10,11 @@ For a PSMove controller, you will do the same, but the sixpair.c will need a sli
 
 Find the line in sixpair.c that reads:
 
-'''
+```
 #define PRODUCT 0x0268
-'''
+```
 and change it to:
-'''
+```
 #define PRODUCT 0x042f
-'''
+```
+Then follow the same instructions as with the PS3 controller.
