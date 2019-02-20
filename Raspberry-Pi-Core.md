@@ -7,7 +7,7 @@ Once the base Pi is set up, you will need some extra packages
 ```
 sudo apt-get update
 sudo apt-get -y upgrade
-sudo apt-get install apache2 php libapache2-mod-php python-flask build-essential python-pip python-dev git bluetooth blueman bluez-hcidump checkinstall libusb-dev libbluetooth-dev joystick pkg-config i2c-tools
+sudo apt-get install apache2 php libapache2-mod-php python-flask build-essential python-pip python-dev python-pygame git bluetooth blueman bluez-hcidump checkinstall libusb-dev libbluetooth-dev joystick pkg-config i2c-tools libsdl1.2-dev libffi-dev
 ```
 
 ## Download code
@@ -23,7 +23,6 @@ Some extra python libraries are required for some scripts. This requirement shou
 sudo pip install future
 sudo pip install requests
 sudo pip install flask
-sudo pip install pygame
 sudo pip install serial
 sudo pip install mysmbus
 sudo pip install Adafruit-PCA9685
