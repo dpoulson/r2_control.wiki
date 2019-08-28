@@ -29,7 +29,12 @@ sudo pip install Adafruit-PCA9685
 sudo pip install configparser
 sudo pip install RPi.GPIO
 sudo pip install SabertoothPacketSerial
+sudo pip install odrive
 ```
+
+or, change into the r2_control directory and run:
+
+``` sudo pip install -r requirements.txt ```
 
 ## Setup i2c
 Follow the directions here to setup and configure i2c on your Pi
