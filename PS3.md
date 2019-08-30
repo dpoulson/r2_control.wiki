@@ -41,7 +41,6 @@ default-agent
 scan on
 ```
 
-```
-connect <mac address>
-trust <mac address>
-```
+Plug in the controller again via USB, and you should then get a prompt to authorise a new service. Type 'yes' and your controller should be paired. Unplug it, press the PS button, and it should connect after a few seconds.
+
+Once connected, it will show up as a standard joystick.
