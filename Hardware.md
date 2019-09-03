@@ -15,6 +15,22 @@ This communicates using a serial protocol with checksums to ensure reliable comm
 
 ### Syren Motor controller
 
+[https://www.dimensionengineering.com/products/syren10](https://www.dimensionengineering.com/products/syren10)
+
+This communicates using a serial protocol with checksums to ensure reliable communication. The python library for this can be found here:
+
+* https://github.com/dpoulson/SabertoothPacketSerial
+
+### ODrive
+
+[https://odriverobotics.com/](https://odriverobotics.com/)
+
+This is an open source dual brushless motor controller. Full instructions for setup are on the odrive website, but just doing:
+
+pip install odrive
+
+should be enough.
+
 ### TeeCees lights
 
 ### RSeries Logics
