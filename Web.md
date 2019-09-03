@@ -8,3 +8,6 @@ sudo /etc/init.d/apache2 restart
 ```
 
 Once this is done you should be able to access the web interface at http://pi_ip/
+
+There is also a newer version of the web interface at http://pi_ip/v2/
+
