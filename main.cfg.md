@@ -10,7 +10,7 @@ There must be at least a [DEFAULT] section with the following details:
     logfile=debug_main.log
     logtofile=true
     modules=body,dome
-    plugins=scripts,audio
+    plugins=Scripts,Audio
 ```    
 
 * _**busid**_ is the i2c bus for your Pi. Normally on older models this is 0, and 1 on newer ones. You can see by doing:
