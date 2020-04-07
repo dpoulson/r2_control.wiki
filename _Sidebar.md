@@ -10,7 +10,7 @@
 * --- [[servo.cfg]]
 * -- [[Controllers]]
 * --- [[Web]]
-* --- [[Telegram_controller]]
+* --- [[Telegram]]
 * --- [[Joysticks]]
 * ---- [[PS3]]
 * ---- [[PSMove]]
