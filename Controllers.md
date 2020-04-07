@@ -3,7 +3,7 @@ The main code provides a [REST API](https://github.com/dpoulson/r2_control/wiki/
 ### [Web Interface](https://github.com/dpoulson/r2_control/wiki/Web) 
 By default, there is always a web interface available at the Pi IP address, this gives control over scripts, simple servo operation, sounds, and also the ability to shutdown the Pi cleanly.
 
-### [Telegram controller](https://github.com/dpoulson/r2_control/wiki/Telegram_controller)
+### [Telegram controller](https://github.com/dpoulson/r2_control/wiki/Telegram)
 If R2 has an internet connection, then it is possible to do some basic communication via Telegram instant messenger
 
 # [Joystick controllers](https://github.com/dpoulson/r2_control/wiki/Joysticks)
