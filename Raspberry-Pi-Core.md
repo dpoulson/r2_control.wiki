@@ -7,7 +7,7 @@ Once the base Pi is set up, you will need some extra packages
 ```
 sudo apt-get update
 sudo apt-get -y upgrade
-sudo apt-get install apache2 php libapache2-mod-php python-flask build-essential python-pip python-dev python-pygame git bluetooth blueman bluez-hcidump checkinstall libusb-dev libbluetooth-dev joystick pkg-config i2c-tools libsdl1.2-dev libffi-dev python3-monotonic python3-future
+sudo apt-get install apache2 php libapache2-mod-php python3-flask build-essential python3-pip python3-dev python3-pygame git bluetooth blueman bluez-hcidump checkinstall libusb-dev libbluetooth-dev joystick pkg-config i2c-tools libsdl1.2-dev libffi-dev python3-monotonic python3-future
 ```
 
 ## Download code
@@ -20,16 +20,13 @@ git clone https://github.com/dpoulson/r2_control.git
 Some extra python libraries are required for some scripts. This requirement should go away when the code is repackaged properly
 
 ```
-sudo pip install future
 sudo pip install requests
-sudo pip install flask
 sudo pip install serial
 sudo pip install mysmbus
 sudo pip install Adafruit-PCA9685
 sudo pip install configparser
 sudo pip install RPi.GPIO
 sudo pip install SabertoothPacketSerial
-sudo pip install monotonic
 sudo pip install odrive
 ```
 
