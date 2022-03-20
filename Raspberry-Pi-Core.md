@@ -7,7 +7,7 @@ Once the base Pi is set up, you will need some extra packages
 ```
 sudo apt-get update
 sudo apt-get -y upgrade
-sudo apt-get install apache2 php libapache2-mod-php python3-flask build-essential python3-pip python3-dev python3-pygame git bluetooth blueman bluez-hcidump checkinstall libusb-dev libbluetooth-dev joystick pkg-config i2c-tools libsdl1.2-dev libffi-dev python3-monotonic python3-future
+sudo apt-get install apache2 php libapache2-mod-php python3-flask build-essential python3-pip python3-dev python3-pygame git bluetooth blueman bluez-hcidump checkinstall libusb-dev libbluetooth-dev joystick pkg-config i2c-tools libsdl1.2-dev libffi-dev python3-monotonic python3-future python3-gunicorn
 ```
 
 ## Download code
