@@ -21,7 +21,7 @@ number, name, min, max, home
 * _max_ is the maximum position for this servo.
 * _home_ is the default home position on power up or if the HOME command is sent.
 
-The min and max positions can be found by experimentation. This stops the servo trying to go too far, and lets you specify a relative position when sending commands. 
+The min and max positions can be found by experimentation. This stops the servo trying to go too far, and lets you specify a relative position when sending commands. There is a handy utility, js_cal.py, in the root of this repo to help you find the correct positions
 
 
 
