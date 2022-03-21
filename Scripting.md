@@ -22,3 +22,7 @@ Current key words:
 * `sound,random,happy` - Plays a random happy sound
 * `sound,Theme001` - Plays the specified MP3 (case sensitive)
 
+### flthy
+
+* `flthy,20000` - Trigger the malfunction effect on the logics
+* `flthy,40500` - Flash the logics red in time with the imperial march
