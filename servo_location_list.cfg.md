@@ -1,7 +1,7 @@
 ### Setup
-The main.cfg can have many servo sections, but by default will have just two. One for the dome, and one for the body. Each has their own servo.cfg file, which is specified in the config section of main.cfg
+The main.cfg can have many servo sections, but by default will have just two. One for the dome, and one for the body. Each has their own servo_<location>_list.cfg file.
 
-### servo.cfg file format:
+### servo config file format:
 
 ```
 0,TopArm,290,570,290
