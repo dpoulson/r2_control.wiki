@@ -5,6 +5,7 @@
 * - [[Install]]
 * -- [[Raspberry Pi Core]]
 * -- [[Main Code]]
+* -- [[Plugins]]
 * -- [[Config Files]]
 * --- [[main.cfg]]
 * --- [[Servo config]]
