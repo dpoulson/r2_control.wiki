@@ -8,7 +8,7 @@
 * -- [[Config Files]]
 * --- [[main.cfg]]
 * --- [[Servo config]]
-* ---- [[servo.cfg]]
+* ---- [[servo_location_list.cfg]]
 * -- [[Controllers]]
 * --- [[Web]]
 * --- [[Telegram]]
