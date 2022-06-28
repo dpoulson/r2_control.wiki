@@ -1,6 +1,8 @@
 # Raspberry Pi Core
 The core is a base install of Raspbian, you can follow any one of hundreds of install guides around the net. Make sure to get all the latest updates on there, and to expand the filesystem to fill the memory card. An 8Gb card is recommended as a minimum. Use the lite version of Rasbian, and not a desktop based version. Running a desktop is just a waste of resources and r2_control is not tested against it. There would probably be issues with sound at least. 
 
+**Please note, there are issues with Debian Bullseye, for now it is best to use Buster**
+
 ## Extra packages
 Once the base Pi is set up, you will need some extra packages
 
