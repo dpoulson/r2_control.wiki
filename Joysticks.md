@@ -9,7 +9,7 @@ sudo systemctl enable r2_joy
 Now, once the Pi is restarted the wrapper script will run and restart on crash. To select which controller to use, a file must be created:
 
 ```
-echo ps3 > /home/pi/r2_control/controllers/.current
+echo ps3 > /home/pi/.r2_config/current_joy
 ```
 
 Changing ps3 to the desired control system.
