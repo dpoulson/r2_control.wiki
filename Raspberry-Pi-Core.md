@@ -58,3 +58,8 @@ sudo systemctl enable r2_control
 * Configure hotspot
 * Configure dial back VPN
 
+If you have a HDMI display hooked up, you may find the jackplug audio doesn't work, this is because the audio is defaulting to the HDMI connection. To make the jackplug default, create a file called /etc/asound.conf and put these lines in it:
+```
+defaults.pcm.card 1
+defaults.ctl.card 1
+```
