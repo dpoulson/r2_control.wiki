@@ -48,7 +48,11 @@ sudo cp /home/pi/r2_control/r2_control.service /lib/systemd/system/
 sudo systemctl enable r2_control
 ```
 
-Disable onboard wifi. The bluetooth and onboard wifi use the same antenna, and if you use both the range will be drastically reduced. 
+Disable onboard wifi. The bluetooth and onboard wifi use the same antenna, and if you use both the range will be drastically reduced. Edit /boot/config.txt and add this line:
+
+```
+dtoverlay=disable-wifi
+```
 
 ## Next steps
 
@@ -60,8 +64,11 @@ Disable onboard wifi. The bluetooth and onboard wifi use the same antenna, and i
 * Configure hotspot
 * Configure dial back VPN
 
-If you have a HDMI display hooked up, you may find the jackplug audio doesn't work, this is because the audio is defaulting to the HDMI connection. To make the jackplug default, create a file called /etc/asound.conf and put these lines in it:
+If you have a HDMI display hooked up, you may find the jackplug audio doesn't work, this is because the audio is defaulting to the HDMI connection. To disable hdmi audio, edit /boot/config.txt, find the line:
 ```
-defaults.pcm.card 1
-defaults.ctl.card 1
+dtoverlay=vc4-kms-v3d
+```
+and change it to:
+```
+dtoverlay=vc4-kms-v3d,noaudio
 ```
