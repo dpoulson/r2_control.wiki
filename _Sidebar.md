@@ -8,6 +8,7 @@
 * -- [[Plugins]]
 * -- [[Config Files]]
 * --- [[main.cfg]]
+* --- [[GPIO]]
 * --- [[Servo config]]
 * ---- [[servo_location_list.cfg]]
 * -- [[Controllers]]
