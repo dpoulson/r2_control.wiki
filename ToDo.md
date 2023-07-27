@@ -7,4 +7,3 @@ Short term todo items
 * PS3 controller configuration app
 * PSMove dual control
 * Take image of SD card for quick install and make available for download
-* Fix for bullseye
