@@ -4,6 +4,8 @@ This file contains the definitions for the GPIO module. It is just a CSV style f
 
 * Pin Number
 * Pin name
+* Default State
 
 Keep the pin name simple, with no spaces. 
 Pin number is the standard GPIO pin numbering.
+Default state is either 0 or 1 (off or on)
