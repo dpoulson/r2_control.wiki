@@ -1,6 +1,6 @@
 # Overview
 
-The core of R2 is a main Raspberry Pi (preferably a Pi3). This comes with onboard wifi and bluetooth.
+The core of R2 is a main Raspberry Pi. This comes with onboard wifi and bluetooth.
 
 This core Raspberry Pi will be connected to the i2c bus through the GPIO pins. 
 
