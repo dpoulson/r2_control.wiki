@@ -45,6 +45,7 @@ In the root directory of r2_control is a service file that will ensure that the 
 ```
 sudo cp /home/pi/r2_control/r2_control.service /lib/systemd/system/
 sudo systemctl enable r2_control
+sudo systemctl start r2_control
 ```
 
 Disable onboard wifi. The bluetooth and onboard wifi use the same antenna, and if you use both the range will be drastically reduced. Edit /boot/config.txt and add this line:
