@@ -5,6 +5,8 @@ Below are the manual steps to install. There is also a premade image to use. Bew
 
 [https://r2-control.s3.amazonaws.com/2023-10-11-r2_control-lite.img](https://r2-control.s3.amazonaws.com/2023-10-11-r2_control-lite.img)
 
+Code for generating these images can be found here: [https://github.com/dpoulson/pi-gen-r2_control](https://github.com/dpoulson/pi-gen-r2_control)
+
 
 ## Extra packages
 Once the base Pi is set up, you will need some extra packages
