@@ -3,7 +3,7 @@ The core is a base install of Raspbian, you can follow any one of hundreds of in
 
 Below are the manual steps to install. There is also a premade image to use. Beware this is still in testing 
 
-https://r2-control.s3.amazonaws.com/2023-10-11-r2_control-lite.img
+[https://r2-control.s3.amazonaws.com/2023-10-11-r2_control-lite.img](https://r2-control.s3.amazonaws.com/2023-10-11-r2_control-lite.img)
 
 
 ## Extra packages
