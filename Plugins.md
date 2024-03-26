@@ -1,7 +1,7 @@
 
 ### Available Plugins
 * [[flthy]] - FlthyMcNasty HP system
-* [[rseries]] - Rseries or any other LogicEngine based system (such as AstroPixels)
+* [[rseries]] - Rseries or any [ReelTwo](https://github.com/reeltwo/Reeltwo) based system (such as [Astropixels](https://we-make-things.co.uk/product/astropixels/))
 * [[Scripts]] - Allow writing and running of scripts to chain commands from a single button/action
 * [[Audio]] - Play audio files
 * [[Vocalizer]] - Talks to a Human Cyborg Relations Vocalizer board over serial to trigger unique sounds
