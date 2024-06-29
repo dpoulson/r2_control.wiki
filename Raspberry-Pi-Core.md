@@ -1,6 +1,8 @@
 # Raspberry Pi Core
 The core is a base install of Raspbian, you can follow any one of hundreds of install guides around the net. Make sure to get all the latest updates on there, and to expand the filesystem to fill the memory card. An 8Gb card is recommended as a minimum. Use the lite version of Rasbian, and not a desktop based version. Running a desktop is just a waste of resources and r2_control is not tested against it. There would probably be issues with sound at least. 
 
+This has only been tested on a Pi3 and Pi4, and I'm unlikely to try to get it working on a Pi5 at least in the near future. There are some fundamental changes that make it harder, not least of which is the loss of the audio jack output on the Pi5.
+
 Below are the manual steps to install. There is also a premade image to use. Beware this is still in testing 
 
 [https://r2-control.s3.amazonaws.com/2023-10-11-r2_control-lite.img](https://r2-control.s3.amazonaws.com/2023-10-11-r2_control-lite.img)
@@ -24,7 +26,7 @@ Next, as the pi user in their home directory, check out the latest version of th
 git clone https://github.com/dpoulson/r2_control.git
 ```
 ## Add python libraries
-Some extra python libraries are required for some scripts. This requirement should go away when the code is repackaged properly
+Some extra python libraries are required for some scripts. Please note that the latest versions of PiOS require a virtual environment and I have not had chance to look into the install process for these.
 
 ```
 sudo pip install requests
